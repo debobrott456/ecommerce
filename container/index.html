@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Food Delivery</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <div class="nav-container">
+     <div>
+       
+      <img src="./image/pngtree-unique-food-logo-png-image_15488394.png" alt="" class="logo">
+     </div>
+    <nav>
+      <a href="index.html">Home</a>
+       <a href="cart.html">Cart</a>
+      <a href="login.html">Login</a>
+    </nav>
+    </div>
+    <div class="search">
+      <input class="input" type="search" name="" id="" placeholder="Search for your favourite items">
+    </div>
+        <img src="./image/food-banner-menu-and-restaurant-social-media-web-banner-template-design_10667176.jpg" alt="">
+
+  </header>
+   <section class="categories">
+    <button onclick="filterItems('all')">All</button>
+    <button onclick="filterItems('burger')">Burger</button>
+    <button onclick="filterItems('pizza')">Pizza</button>
+    <button onclick="filterItems('sandwich')">Sandwich</button>
+  </section>
+  <main class="menu">
+    <div class="container">
+         <div class="food-card">
+      <img src="image/homemade-pizza-monterey-jack-cheese.jpg" alt="Pizza">
+      <h3>chicken Pizza</h3>
+      <p>415 Tk</p>
+      <button class="add-to-cart" data-name="chicken Pizza" data-price="415 Tk">Add to Cart</button>
+    </div>
+    <div class="food-card">
+      <img src="image/Cheese_Pizza.jpg" alt="Burger">
+      <h3>Classic Cheese Pizza</h3>
+      <p>455 Tk</p>
+     <button class="add-to-cart" data-name="Classic Cheese Pizza" data-price="455 Tk">Add to Cart</button>
+    </div>
+    <div class="food-card">
+      <img src="image/Veg-Burger-Recipe.jpg" alt="Sushi">
+      <h3>Vegitable Burger</h3>
+      <p>275 Tk</p>
+      <button class="add-to-cart" data-name="Vegitable Burger" data-price="275 Tk">Add to Cart</button>
+    </div>
+    <div class="food-card">
+      <img src="image/chicken burger.jpg" alt="Sushi">
+      <h3>Chicken Burger</h3>
+      <p>300 Tk</p>
+      <button class="add-to-cart" data-name="Chicken Burger" data-price="300 Tk">Add to Cart</button>
+    </div>
+     <div class="food-card">
+      <img src="image/Club-sandwich.jpg" alt="Sushi">
+      <h3>Classic Sandwich</h3>
+      <p>250 Tk</p>
+      <button class="add-to-cart" data-name="Classic Sandwich" data-price="250 Tk">Add to Cart</button>
+    </div>
+     <div class="food-card">
+      <img src="image/Rotisserie-Chicken-Sandwich.jpg" alt="Sushi">
+      <h3>Chicken Sandwich</h3>
+      <p>285 Tk</p>
+     <button class="add-to-cart" data-name="Chicken Sandwich" data-price="285 Tk">Add to Cart</button>
+    </div>
+    </div>
+
+     <div class="footer-column">
+        <h3>Let's Message me</h3>
+        <form action="">
+            <input type="text" name="" id="" placeholder="Your name" class="input-3">
+            <input type="email" name="" id=""placeholder="Your email" class="input-3">
+            <textarea name="" id="" cols="30" rows="10" class="input-3"></textarea>
+            <div class="text-center">  <input class="btn-primary" type="submit" value="Submit"></div>
+    </form>
+     </div>
+   
+  </main>
+
+  <footer class="footer">
+
+    <div class="column-container">
+      <div class="column">
+        <p>Home page</p>
+        <p>About Us</p>
+        <p>Blog Section</p>
+        <p>Frequently Asked</p>
+      </div>
+      <div class="column">
+        <p>Features</p>
+        <p>Pricing</p>
+        <p>Privacy Policy</p>
+        <p>Terms of Service</p>
+      </div>
+       <div class="icons">
+            <a href="https://www.facebook.com/debobroto.kumarjoy/"><ion-icon name="logo-facebook"></ion-icon></a>
+            <a href="https://www.instagram.com/joykumar3596?igsh=YzljYTk1ODg3Zg=="><ion-icon name="logo-instagram"></ion-icon></a>
+            <a href="https://x.com/Gjoykunmnar?t=q08J1ilB4Ec3D3IS7zf41Q&s=07"><ion-icon name="logo-twitter"></ion-icon></a>
+        </div>
+    </div>
+   
+  </footer>
+  <script src="script.js"></script>
+      <script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
+<script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
+
+</body>
+</html>
